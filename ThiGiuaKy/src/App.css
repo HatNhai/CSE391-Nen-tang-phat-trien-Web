@@ -1,0 +1,34 @@
+body {
+  background: linear-gradient(135deg, #7c3aed, #6366f1);
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+}
+
+.card {
+  border-radius: 1rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+  background: linear-gradient(to right, #7c3aed, #6366f1);
+  border: none;
+}
+.btn-primary:hover {
+  background: linear-gradient(to right, #6d28d9, #4f46e5);
+}
+
+.btn.active-tab {
+  background-color: #7c3aed !important;
+  color: white !important;
+  border: none;
+}
+.btn.filter-btn {
+  background-color: #f1f5f9;
+  color: #333;
+}
+
+.card-body .display-6 {
+  font-size: 2rem;
+  font-weight: bold;
+}
